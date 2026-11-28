@@ -17,7 +17,7 @@ permalink: "{{ site.pages.projet.url[lang] }}"
       </p>
       {%- endif %}
       {%- for p in P.paragraphes %}
-      <p>{{ p | t(lang) }}</p>
+      <p>{{ p | t(lang) | liens | safe }}</p>
       {%- endfor %}
     </div>
     <figure class="projet-photo">

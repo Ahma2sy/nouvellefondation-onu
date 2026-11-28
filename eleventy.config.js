@@ -41,6 +41,13 @@ export default function (eleventyConfig) {
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
       .replace(/\*([^*]+)\*/g, "<em>$1</em>")
   );
+  // {{ texte | liens | safe }} : comme « italique », et [mot](https://…) devient un lien.
+  eleventyConfig.addFilter("liens", (value) =>
+    String(value ?? "")
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+  );
   eleventyConfig.addFilter("head", (list, n) => (list || []).slice(0, n));
   eleventyConfig.addFilter("hote", (url) => new URL(url).hostname.replace(/^www\./, ""));
   eleventyConfig.addFilter("trierParDate", (list) =>
