@@ -1,4 +1,4 @@
-# Page « Agir » : pétitions et contact (fr, en, es)
+# Page « Agir » : pétitions et contact (fr, en, es)
 
 titre:
   fr: Agir avec nous
@@ -27,9 +27,9 @@ actions:
     en: French National Assembly petition
     es: Petición en la Asamblea Nacional francesa
   texte:
-    fr: La pétition officielle déposée sur le site de l’Assemblée nationale.
-    en: The official petition filed on the French National Assembly website.
-    es: La petición oficial presentada en el sitio de la Asamblea Nacional francesa.
+    fr: 'La pétition officielle déposée sur le site de l’Assemblée nationale. Sur le site des pétitions de l’Assemblée nationale, tapez « Nouvelle Fondation » dans la barre de recherche pour accéder à la pétition.'
+    en: 'The official petition filed on the French National Assembly website. On the Assembly’s petitions website, type “Nouvelle Fondation” in the search bar to reach the petition.'
+    es: 'La petición oficial presentada en el sitio de la Asamblea Nacional francesa. En el sitio de peticiones de la Asamblea Nacional, escriba «Nouvelle Fondation» en la barra de búsqueda para acceder a la petición.'
   bouton:
     fr: Signer sur le site de l’Assemblée
     en: Sign on the Assembly website

@@ -50,6 +50,7 @@ permalink: "{{ site.pages.projet.url[lang] }}"
       <div class="encouragement">
         <h2>{{ P.encouragement.titre | t(lang) }}</h2>
         <p><strong>{{ P.encouragement.nom | t(lang) }}</strong><span>{{ P.encouragement.role | t(lang) }}</span></p>
+        {%- if P.encouragement.url %}<p class="encouragement-lien"><a href="{{ P.encouragement.url }}">{{ P.encouragement.lien | t(lang) }}</a></p>{% endif %}
       </div>
       {%- endif %}
       <h2 class="spaced">{{ P.documentsTitre | t(lang) }}</h2>

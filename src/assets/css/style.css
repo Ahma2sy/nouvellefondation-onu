@@ -318,3 +318,6 @@ p { margin: 0; }
 .encouragement span { color: var(--ink-soft); }
 @media (max-width: 600px) { .header-actions .icon-link { display: none; } }
 @media (max-width: 420px) { .brand { font-size: 1.12rem; gap: .5rem; } .brand img { width: 40px; height: 40px; } }
+
+/* Citations longues (lettres) : espace entre les paragraphes */
+.prose blockquote p + p { margin-top: .9em; }
